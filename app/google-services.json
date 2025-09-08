@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "30756484920",
+    "project_id": "traveling-c2236",
+    "storage_bucket": "traveling-c2236.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30756484920:android:3da01412f3e9ee307a33cd",
+        "android_client_info": {
+          "package_name": "ir.gh.traveling2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "30756484920-q6amj0jjqscrs776b1acvbl2m0id27tu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "ir.gh.traveling2",
+            "certificate_hash": "efce9b2e998eec589f7fa7ac9bd227532dcb1623"
+          }
+        },
+        {
+          "client_id": "30756484920-281nsiaikc53imdg5vm66r12ndbsi1vs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTTAW1y2iRsSoN8DeN4NmaCqcxxIVKyWs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "30756484920-281nsiaikc53imdg5vm66r12ndbsi1vs.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

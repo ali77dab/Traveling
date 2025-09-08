@@ -1,0 +1,99 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EBF1FB">
+
+    <!-- شمارش سفرها -->
+    <TextView
+        android:id="@+id/tvTripCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Number of trips: 0"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_margin="16dp"
+        android:textColor="#183661" />
+
+    <!-- لیست سفرها -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvTrips"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_below="@id/tvTripCount"
+        android:layout_above="@id/bottomBar"
+        android:layout_margin="8dp" />
+
+    <!-- نوار پایینی با فاصله بیشتر بین دکمه‌ها -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentBottom="true"
+        android:background="#EBF1FB"
+        android:padding="8dp"
+        android:gravity="center">
+
+        <!-- Spacer برای فاصله سمت چپ -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/btnProfile"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@null"
+            android:contentDescription="Profile"
+            android:src="@drawable/ic_person_outline_24" />
+
+        <!-- Spacer بین دکمه‌ها -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/btnViewMap"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@null"
+            android:contentDescription="Map"
+            android:src="@drawable/baseline_map_24" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/btnViewCalendar"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@null"
+            android:contentDescription="Calendar"
+            android:src="@drawable/baseline_calendar_today_24" />
+
+        <!-- Spacer برای فاصله سمت راست -->
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+
+    <!-- FloatingActionButton برای افزودن سفر -->
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddTrip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="16dp"
+        android:backgroundTint="#FCD307"
+        android:contentDescription="Add Trip"
+        app:srcCompat="@android:drawable/ic_input_add" />
+
+</RelativeLayout>

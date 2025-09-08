@@ -1,0 +1,77 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- مقصد -->
+    <EditText
+        android:id="@+id/etDestination"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Destination"
+        android:inputType="textPersonName"
+        android:minHeight="48dp"
+        android:padding="16dp" /> <!-- افزایش اندازه هدف لمسی -->
+
+    <!-- تاریخ شروع -->
+    <EditText
+        android:id="@+id/etStartDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Start Date (yyyy-MM-dd)"
+        android:inputType="date"
+        android:minHeight="48dp"
+        android:padding="16dp" /> <!-- افزایش اندازه هدف لمسی -->
+
+    <!-- تاریخ پایان -->
+    <EditText
+        android:id="@+id/etEndDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="End Date (yyyy-MM-dd)"
+        android:inputType="date"
+        android:minHeight="48dp"
+        android:padding="16dp" /> <!-- افزایش اندازه هدف لمسی -->
+
+    <!-- بودجه -->
+    <EditText
+        android:id="@+id/etBudget"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Budget (e.g. 1500$)"
+        android:inputType="numberDecimal"
+        android:minHeight="48dp"
+        android:padding="16dp" /> <!-- افزایش اندازه هدف لمسی -->
+
+    <!-- یادداشت -->
+    <EditText
+        android:id="@+id/etNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Notes"
+        android:inputType="textMultiLine"
+        android:minHeight="48dp"
+        android:padding="16dp" /> <!-- افزایش اندازه هدف لمسی -->
+
+    <!-- یادآوری -->
+    <CheckBox
+        android:id="@+id/cbReminder"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:text="Set Reminder" /> <!-- افزایش اندازه هدف لمسی -->
+
+    <!-- دکمه ذخیره -->
+    <Button
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save Trip"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="#183661"
+        android:textColor="#FCD307" />
+        />
+
+</LinearLayout>

@@ -1,0 +1,31 @@
+<resources>
+    <!-- نمایش داینامیک تعداد سفر -->
+    <string name="number_of_trips_dynamic">Number of Trips: %1$d</string>
+    <string name="number_of_trips_dynamic_placeholder">Number of Trips: 0</string>
+
+    <!-- نام اپلیکیشن -->
+    <string name="app_name">Travel Mate</string>
+
+    <!-- توضیحات دکمه‌ها برای دسترسی‌پذیری -->
+    <string name="desc_profile">نمایه کاربری</string>
+    <string name="desc_explore">جستجو</string>
+    <string name="desc_map">نمایش نقشه</string>
+    <string name="desc_calendar">نمایش تقویم</string>
+    <string name="desc_add_trip">افزودن سفر جدید</string>
+
+    <string name="desc_trip_count">شمارش تعداد سفرها</string>
+    <string name="desc_trip_list">لیست سفرها</string>
+
+    <string name="email">ایمیل</string>
+    <string name="password">رمز عبور</string>
+    <string name="log_in">ورود</string>
+    <string name="sign_up">ثبت‌نام</string>
+    <string name="sign_up_link">اکانت ندارید؟ ثبت‌نام کنید</string>
+    <string name="hint_first_name">First Name</string>
+    <string name="hint_last_name">Last Name</string>
+    <string name="hint_phone_number">Phone Number</string>
+    <string name="hint_personal_note">Personal Note</string>
+    <string name="save">Save</string>
+    <string name="profile_picture">Profile Picture</string>
+
+</resources>
